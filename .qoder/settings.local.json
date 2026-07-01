@@ -1,0 +1,7 @@
+{
+  "enabledPlugins": {
+    "superpowers@local": true,
+    "bb-browser@local": true,
+    "ui-ux-pro-max@local": true
+  }
+}

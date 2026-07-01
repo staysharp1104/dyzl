@@ -1,0 +1,14 @@
+{
+  "name": "ui-ux-pro-max",
+  "displayName": "UI/UX Pro Max",
+  "version": "1.0.0",
+  "description": "UI/UX design intelligence for web and mobile. 50+ styles, 161 color palettes, 57 font pairings, brand identity, design systems, banners, slides, and more.",
+  "descriptionZh": "UI/UX 设计智能工具集。支持 50+ 样式、161 色调板、57 种字体配对，包含品牌设计、设计系统、横幅、幻灯片等 7 个专业技能。",
+  "author": {
+    "name": "UI/UX Pro Max"
+  },
+  "keywords": ["qoder-plugin", "skill", "ui", "ux", "design", "brand", "frontend"],
+  "category": "developer-tools",
+  "tags": ["skill", "design", "ui", "ux", "brand", "frontend"],
+  "skills": "./skills/"
+}

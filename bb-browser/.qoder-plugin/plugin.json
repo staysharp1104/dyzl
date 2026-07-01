@@ -1,0 +1,16 @@
+{
+  "name": "bb-browser",
+  "displayName": "BB Browser",
+  "version": "0.14.2",
+  "description": "Your browser is the API. CLI for AI agents to control Chrome with your login state. Browser automation, information retrieval, form filling, and site system.",
+  "descriptionZh": "你的浏览器就是 API。AI 代理通过 Chrome 控制浏览器（使用你的登录态），获取公域和私域信息。支持网页访问、表单填写、信息提取、site 系统一键调用等高级功能。",
+  "author": {
+    "name": "yan5xu"
+  },
+  "homepage": "https://github.com/epiral/bb-browser#readme",
+  "repository": "https://github.com/epiral/bb-browser",
+  "keywords": ["qoder-plugin", "skill", "browser", "automation", "chrome", "cdp"],
+  "category": "developer-tools",
+  "tags": ["skill", "browser", "automation", "web-scraping"],
+  "skills": "./skills/"
+}

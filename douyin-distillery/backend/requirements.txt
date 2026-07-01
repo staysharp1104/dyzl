@@ -1,0 +1,21 @@
+# Web Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# Database
+sqlalchemy[asyncio]>=2.0.30
+aiosqlite>=0.20.0
+
+# HTTP & API
+httpx>=0.28.0
+openai>=1.30.0
+
+# Document Generation
+openpyxl>=3.1.0
+
+# Text Processing
+jieba>=0.42.1
+
+# Utils
+python-dotenv>=1.0.0
+pydantic>=2.7.0
