@@ -1,0 +1,16 @@
+{
+  "name": "skill-creator",
+  "displayName": "Skill Creator",
+  "version": "0.1.0",
+  "description": "A skill for creating new skills and iteratively improving them through testing, evaluation, and description optimization.",
+  "descriptionZh": "用于创建新技能并通过测试、评估和描述优化来迭代改进已有技能的工具。",
+  "author": {
+    "name": "Anthropic"
+  },
+  "homepage": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+  "repository": "https://github.com/anthropics/skills",
+  "keywords": ["qoder-plugin", "skill"],
+  "category": "developer-tools",
+  "tags": ["skill", "skill-creation", "evaluation"],
+  "skills": "./skills/"
+}

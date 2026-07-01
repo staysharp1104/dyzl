@@ -1,0 +1,19 @@
+{
+  "name": "superpowers",
+  "displayName": "Superpowers",
+  "version": "6.1.0",
+  "description": "Complete software development methodology for coding agents: TDD, debugging, collaboration patterns, and proven techniques",
+  "descriptionZh": "编码代理的完整软件开发方法论：TDD、调试、协作模式和成熟技术",
+  "author": {
+    "name": "Jesse Vincent",
+    "email": "jesse@fsck.com"
+  },
+  "homepage": "https://github.com/obra/superpowers",
+  "repository": "https://github.com/obra/superpowers",
+  "logo": "./assets/avatar.svg",
+  "keywords": ["qoder-plugin", "skill", "tdd", "debugging", "collaboration", "workflow"],
+  "category": "developer-tools",
+  "tags": ["skill", "testing", "debugging", "workflow"],
+  "skills": "./skills/",
+  "preserveUpstreamMetadata": true
+}
